@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harish B — AI Engineer · Deloitte · VIT</title>
+  <meta name="description" content="Harish B builds AI agents that automate real work — retail GenAI workflows at Deloitte, computer vision for smallholder farmers, and RAG systems on Cloud Run.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3CradialGradient id='g' cx='35%25' cy='30%25' r='80%25'%3E%3Cstop offset='0%25' stop-color='%23ffffff'/%3E%3Cstop offset='45%25' stop-color='%2333b5e5'/%3E%3Cstop offset='100%25' stop-color='%23279c8a'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='32' cy='32' r='28' fill='url(%23g)'/%3E%3C/svg%3E">
+</head>
+<body>
+
+  <!-- background gradient -->
+  <div class="xp-bg" aria-hidden="true"></div>
+
+  <!-- floating bubbles -->
+  <div class="bubbles" aria-hidden="true"></div>
+
+  <!-- ======================= LOGIN / BOOT ======================= -->
+  <div class="login" id="login">
+    <p class="login__prompt">To begin, click your user name</p>
+    <button class="login__account" id="login-btn" type="button">
+      <span class="login__tile">
+        <img src="profile.png" alt="" width="96" height="96">
+        <span class="login__tile-gloss" aria-hidden="true"></span>
+      </span>
+      <span class="login__name">Harish B</span>
+    </button>
+    <p class="login__hint mono">after log on, you can add or change accounts</p>
+    <p class="login__brand">Windows harish XP</p>
+  </div>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ======================= NAV ======================= -->
+  <header class="topbar glass">
+    <nav class="topbar__inner" aria-label="Primary">
+      <a class="brand" href="#top">
+        <span class="brand__orb" aria-hidden="true"><span class="brand__orb-inner">H</span></span>
+        <span class="brand__name">harish<span class="brand__name-accent">.b</span></span>
+      </a>
+      <ul class="topbar__links">
+        <li><a class="topbar__link" href="#about">About</a></li>
+        <li><a class="topbar__link" href="#experience">Experience</a></li>
+        <li><a class="topbar__link" href="#projects">Projects</a></li>
+        <li><a class="topbar__link" href="#contact">Contact</a></li>
+      </ul>
+      <a class="btn btn--sm btn--primary topbar__cta" href="#contact">Hire me</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ======================= DESKTOP ICONS ======================= -->
+    <aside class="rail" aria-label="Desktop icons">
+      <a class="rail__icon" href="#about" data-tip="My Profile">
+        <svg class="rail__svg" viewBox="0 0 48 48" aria-hidden="true">
+          <defs>
+            <linearGradient id="ic-user-h" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#e8f4ff"/><stop offset="1" stop-color="#6fb2f0"/>
+            </linearGradient>
+            <linearGradient id="ic-user-b" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#8fc8ff"/><stop offset="1" stop-color="#2a6fd0"/>
+            </linearGradient>
+          </defs>
+          <circle cx="24" cy="15" r="8.5" fill="url(#ic-user-h)" stroke="#0e3d74" stroke-width="1.2"/>
+          <ellipse cx="21" cy="13.5" rx="4" ry="2.6" fill="#ffffff" opacity="0.75"/>
+          <path d="M8.5 41c0-8.5 6.9-14.5 15.5-14.5S39.5 32.5 39.5 41z" fill="url(#ic-user-b)" stroke="#0e3d74" stroke-width="1.2"/>
+          <ellipse cx="24" cy="31" rx="15.5" ry="9.5" fill="url(#ic-user-b)"/>
+          <ellipse cx="19" cy="28.5" rx="6" ry="3.4" fill="#ffffff" opacity="0.35"/>
+        </svg>
+        <span class="rail__label">About</span>
+      </a>
+      <a class="rail__icon" href="#experience" data-tip="My Work Log">
+        <svg class="rail__svg" viewBox="0 0 48 48" aria-hidden="true">
+          <defs>
+            <linearGradient id="ic-fold-f" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#f4b11a"/>
+            </linearGradient>
+            <linearGradient id="ic-fold-b" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#ffd35c"/><stop offset="1" stop-color="#d98d00"/>
+            </linearGradient>
+          </defs>
+          <path d="M5 12h13l4.5 5H43a3 3 0 0 1 3 3v21a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V15a3 3 0 0 1 3-3z" fill="url(#ic-fold-b)" stroke="#a06b00" stroke-width="1.2"/>
+          <path d="M22 17h21v2H26z" fill="#fff" opacity="0.25"/>
+          <path d="M18 21h18v19H18z" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/>
+          <path d="M22 26h10M22 30h10M22 34h7" stroke="#9db4cc" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span class="rail__label">Experience</span>
+      </a>
+      <a class="rail__icon" href="#projects" data-tip="My Projects">
+        <svg class="rail__svg" viewBox="0 0 48 48" aria-hidden="true">
+          <defs>
+            <linearGradient id="ic-mon-s" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#79b8ff"/><stop offset="1" stop-color="#1d5fd4"/>
+            </linearGradient>
+            <linearGradient id="ic-mon-f" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#e8eef8"/><stop offset="1" stop-color="#9fb2cc"/>
+            </linearGradient>
+          </defs>
+          <rect x="6" y="8" width="36" height="25" rx="3" fill="url(#ic-mon-s)" stroke="#0b2c5e" stroke-width="1.4"/>
+          <path d="M6 11l6.5-6h22L41 11z" fill="#ffffff" opacity="0.28"/>
+          <path d="M9 30h30v3a3 3 0 0 1-3 3H12a3 3 0 0 1-3-3z" fill="#4a6f9c" opacity="0.35"/>
+          <rect x="19.5" y="36" width="9" height="5" fill="url(#ic-mon-f)" stroke="#5c7391" stroke-width="1"/>
+          <rect x="14" y="41" width="20" height="4" rx="2" fill="url(#ic-mon-f)" stroke="#5c7391" stroke-width="1"/>
+          <circle cx="21" cy="19" r="5" fill="#ffffff" opacity="0.3"/>
+        </svg>
+        <span class="rail__label">Projects</span>
+      </a>
+      <a class="rail__icon" href="#contact" data-tip="Contact Me">
+        <svg class="rail__svg" viewBox="0 0 48 48" aria-hidden="true">
+          <defs>
+            <linearGradient id="ic-mail-b" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#8fc8f8"/><stop offset="1" stop-color="#2a6fd0"/>
+            </linearGradient>
+          </defs>
+          <rect x="4" y="11" width="40" height="27" rx="4" fill="url(#ic-mail-b)" stroke="#1c4d96" stroke-width="1.4"/>
+          <path d="M4 17l20 13 20-13v21a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z" fill="#ffffff"/>
+          <path d="M4 16.5L24 29l20-12.5" fill="none" stroke="#1c4d96" stroke-width="1.6"/>
+          <path d="M9 34h10M9 38h6" stroke="#9db4cc" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span class="rail__label">Contact</span>
+      </a>
+      <button class="rail__icon" id="recycle" type="button" data-tip="Recycle Bin — empty">
+        <svg class="rail__svg" viewBox="0 0 48 48" aria-hidden="true">
+          <defs>
+            <linearGradient id="ic-bin-t" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#e2edf8"/><stop offset="1" stop-color="#a9c4e0"/>
+            </linearGradient>
+            <linearGradient id="ic-bin-b" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#c2d8ec"/><stop offset="1" stop-color="#7fa3c9"/>
+            </linearGradient>
+          </defs>
+          <path d="M11.5 12h25l-2 28a4 4 0 0 1-4 3.6h-13a4 4 0 0 1-4-3.6z" fill="url(#ic-bin-b)" stroke="#4a6f9c" stroke-width="1.4"/>
+          <path d="M13 34l.5 6a4 4 0 0 0 4 3.6h13a4 4 0 0 0 4-3.6l.5-6z" fill="#ffffff" opacity="0.5"/>
+          <rect x="9" y="9" width="30" height="5.5" rx="2.5" fill="url(#ic-bin-t)" stroke="#4a6f9c" stroke-width="1.2"/>
+          <g fill="none" stroke="#2f9a3a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M24 27v-6"/><path d="M24 21l-3.4 3.4M24 21l3.4 3.4"/>
+            <path d="M31 32.5l5.2 2.6"/><path d="M36.2 35.1l-4.9.6M36.2 35.1l-1.8-4.6"/>
+            <path d="M17 32.5l-5.2 2.6"/><path d="M11.8 35.1l4.9.6M11.8 35.1l1.8-4.6"/>
+          </g>
+        </svg>
+        <span class="rail__label">Recycle Bin</span>
+      </button>
+    </aside>
+
+    <!-- ======================= HERO / WELCOME CENTER ======================= -->
+    <section id="top" class="hero">
+      <div class="hero__beam" aria-hidden="true"></div>
+      <div class="welcome glass reveal">
+        <div class="welcome__strip">
+          <span class="welcome__led" aria-hidden="true"></span>
+          <span class="welcome__status">Welcome Center — Analyst Intern @ Deloitte · All systems operational</span>
+          <span class="welcome__coords" aria-hidden="true">IST · +05:30</span>
+        </div>
+        <div class="welcome__body">
+          <div class="welcome__avatar" role="img" aria-label="Portrait of Harish B">
+            <img class="welcome__avatar-img" src="profile.png" alt="" width="128" height="128">
+            <span class="welcome__avatar-gloss" aria-hidden="true"></span>
+          </div>
+          <p class="welcome__eyebrow">User profile: <span class="mono">harishb</span> · B.Tech CSE, VIT &rsquo;26</p>
+          <h1 class="welcome__title">Hi, I&rsquo;m Harish.</h1>
+          <p class="welcome__lead">
+            I build AI agents that automate <em>real work</em> &mdash; retail GenAI
+            workflows at Deloitte, computer vision that grades cardamom for
+            smallholder farmers, and RAG systems serving answers in under two seconds.
+          </p>
+          <div class="welcome__actions">
+            <a class="btn btn--xl btn--primary" href="#contact">Start a conversation</a>
+            <a class="btn btn--xl btn--ghost" href="#projects">Browse my work</a>
+          </div>
+          <dl class="welcome__stats">
+            <div class="chip">
+              <dt class="chip__num">15K<span class="chip__plus">+</span></dt>
+              <dd class="chip__label">transactions processed daily</dd>
+            </div>
+            <div class="chip">
+              <dt class="chip__num">92.7<span class="chip__plus">%</span></dt>
+              <dd class="chip__label">cardamom classification accuracy</dd>
+            </div>
+            <div class="chip">
+              <dt class="chip__num">99.9<span class="chip__plus">%</span></dt>
+              <dd class="chip__label">uptime across deployed systems</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= ABOUT / VISTA DIALOG ======================= -->
+    <section id="about" class="section">
+      <h2 class="section__eyebrow reveal"><span class="mono">user profile</span> &mdash; education &amp; skills</h2>
+      <div class="dialog glass reveal">
+        <div class="dialog__titlebar">
+          <span class="dialog__icon" aria-hidden="true">H</span>
+          <span class="dialog__title">About Harish — <span class="mono">harishb</span></span>
+          <span class="dialog__buttons" aria-hidden="true">
+            <button class="dialog__btn dialog__btn--help" type="button" tabindex="-1">?</button>
+            <button class="dialog__btn dialog__btn--min" type="button" tabindex="-1">&#8211;</button>
+            <button class="dialog__btn dialog__btn--close" type="button" tabindex="-1">&#215;</button>
+          </span>
+        </div>
+        <div class="dialog__body">
+          <div class="dialog__text">
+            <p>
+              Hi! I&rsquo;m Harish, a Computer Science engineer bridging the gap
+              between deep technical architecture and business strategy. Currently
+              at Deloitte, I specialize in agentic and generative AI for enterprise
+              digital transformation.
+            </p>
+            <p>
+              My experience spans from engineering AI-powered IoT automation
+              pipelines with IIT Madras to leading cross-functional teams that
+              turn technical rigor into tangible commercial value.
+            </p>
+            <p>
+              When I&rsquo;m not solving multi-dimensional tech problems, I&rsquo;m
+              diving into ancient history or playing football. Let&rsquo;s connect
+              if you&rsquo;re obsessed with building tech that moves the needle.
+            </p>
+            <p class="dialog__edu mono">VIT Vellore &middot; B.Tech CSE &middot; 8.83 CGPA &middot; 2022&ndash;2026</p>
+            <ul class="badges" aria-label="Certifications">
+              <li>McKinsey Forward</li>
+              <li>Oracle OIC Application Integration Professional</li>
+              <li>OCI Foundations Associate</li>
+              <li>Oracle Fusion AI Agent Studio</li>
+              <li>OCI AI Foundations</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= EXPERIENCE / EVENT VIEWER ======================= -->
+    <section id="experience" class="section">
+      <h2 class="section__eyebrow reveal"><span class="mono">event viewer</span> &mdash; work log, newest first</h2>
+      <div class="log glass reveal">
+        <div class="log__head">
+          <span class="log__head-title">Work experience</span>
+          <span class="log__head-meta mono">2 events · sorted by date</span>
+        </div>
+
+        <article class="event">
+          <span class="event__icon" aria-hidden="true" title="Information">i</span>
+          <div class="event__body">
+            <div class="event__row">
+              <h3 class="event__title">Analyst Intern &mdash; Deloitte</h3>
+              <span class="event__date mono">Jan 2026 &ndash; Present</span>
+            </div>
+            <p class="event__meta mono">Source: Enterprise GenAI &nbsp;·&nbsp; Task: Retail automation</p>
+            <p class="event__desc">
+              Architecting autonomous workflow automations for 3 retail GenAI use
+              cases. Deployed 3 agents and 10+ REST/SOAP integrations bridging
+              legacy and cloud systems &mdash; 15,000+ transactions daily at 99.9%
+              uptime. Engineering multi-agent Procure-to-Pay and Inventory
+              workflows with RAG and Business Object tools.
+            </p>
+          </div>
+        </article>
+
+        <article class="event">
+          <span class="event__icon" aria-hidden="true" title="Information">i</span>
+          <div class="event__body">
+            <div class="event__row">
+              <h3 class="event__title">Project Intern &mdash; RuTAG, IIT Madras</h3>
+              <span class="event__date mono">May 2025 &ndash; Jul 2025</span>
+            </div>
+            <p class="event__meta mono">Source: Computer Vision &nbsp;·&nbsp; Task: Drying-stage classification</p>
+            <p class="event__desc">
+              Optimised cardamom drying-stage classification with EfficientNet-B0
+              (92.7% accuracy, 80% less manual inspection), fused CV with IoT
+              sensor data, and deployed a TorchScript model on Raspberry Pi 4 at
+              sub-200ms latency with a live dashboard.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ======================= PROJECTS / GADGETS ======================= -->
+    <section id="projects" class="section">
+      <h2 class="section__eyebrow reveal"><span class="mono">installed applications</span> &mdash; flagship builds</h2>
+      <div class="grid">
+        <article class="gadget glass reveal">
+          <div class="gadget__gloss" aria-hidden="true"></div>
+          <h3 class="gadget__name"><a href="https://github.com/harish043/finance-agent" target="_blank" rel="noopener">Autonomous Financial Analysis Agent</a></h3>
+          <p class="gadget__desc">Multi-agent pipeline that synthesises market data and news &mdash; and an accountability engine that settles every BUY/SELL/HOLD call against realised 30- and 90-day prices.</p>
+          <ul class="gadget__tags" aria-label="Technologies">
+            <li>LangGraph</li><li>Gemini</li><li>FastAPI</li><li>Redis</li>
+          </ul>
+          <dl class="gadget__stats">
+            <div><dt>85%</dt><dd>faster decisions</dd></div>
+            <div><dt>99.9%</dt><dd>uptime</dd></div>
+          </dl>
+          <span class="gadget__status mono">&#9679; running</span>
+        </article>
+
+        <article class="gadget glass reveal">
+          <div class="gadget__gloss" aria-hidden="true"></div>
+          <h3 class="gadget__name"><a href="https://github.com/harish043/vitara-app" target="_blank" rel="noopener">RAG GenAI College Assistant</a></h3>
+          <p class="gadget__desc">Production RAG over 50+ academic sources with rank-aware retrieval on Cloud Run &mdash; answers in under 2 seconds, with sources.</p>
+          <ul class="gadget__tags" aria-label="Technologies">
+            <li>LangChain</li><li>ChromaDB</li><li>GCP</li><li>Docker</li>
+          </ul>
+          <dl class="gadget__stats">
+            <div><dt>80%</dt><dd>queries automated</dd></div>
+            <div><dt>&lt;2s</dt><dd>answer latency</dd></div>
+          </dl>
+          <span class="gadget__status mono">&#9679; running</span>
+        </article>
+      </div>
+
+      <p class="section__more reveal">
+        <span class="section__more-label mono">more from github</span>
+        <span class="section__more-tags">
+          <a href="https://github.com/harish043/football-vision-analyzer" target="_blank" rel="noopener">Football Vision Analyzer</a>
+          <a href="https://github.com/harish043/smart-ventilation" target="_blank" rel="noopener">Smart Ventilation</a>
+          <a href="https://github.com/harish043/tarantino-app" target="_blank" rel="noopener">Tarantino</a>
+        </span>
+        <a class="btn btn--sm btn--ghost" href="https://github.com/harish043" target="_blank" rel="noopener">github.com/harish043</a>
+      </p>
+    </section>
+
+    <!-- ======================= CONTACT ======================= -->
+    <section id="contact" class="section">
+      <h2 class="section__eyebrow reveal"><span class="mono">start a conversation</span></h2>
+      <div class="contact glass reveal">
+        <p class="contact__lead">
+          Hiring, collab, or a model that needs a second pair of eyes &mdash;
+          my inbox is on and the notifications are enabled.
+        </p>
+        <a class="btn btn--xl btn--green" href="mailto:harishbala20042004@gmail.com">
+          harishbala20042004@gmail.com
+        </a>
+        <p class="contact__phone"><a class="mono" href="tel:+919677010469">+91 96770 10469</a></p>
+        <div class="contact__links">
+          <a class="btn btn--ghost" href="https://linkedin.com/in/harishb04" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn--ghost" href="https://github.com/harish043" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================= FOOTER / SYSTEM TRAY ======================= -->
+  <!-- ======================= TASKBAR ======================= -->
+  <div class="taskbar">
+    <button class="start" type="button" aria-expanded="false" aria-controls="startmenu">
+      <span class="start__flag" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span class="start__label">start</span>
+    </button>
+
+    <div class="taskbar__windows" role="toolbar" aria-label="Open windows">
+      <a class="taskbar__window" href="#about">About</a>
+      <a class="taskbar__window" href="#experience">Experience</a>
+      <a class="taskbar__window" href="#projects">Projects</a>
+      <a class="taskbar__window" href="#contact">Contact</a>
+    </div>
+
+    <p class="taskbar__clock mono" id="clock" aria-live="off">--:--:-- IST</p>
+
+    <div class="start-menu glass" id="startmenu" hidden>
+      <div class="start-menu__user">
+        <span class="start-menu__avatar" aria-hidden="true"><img src="profile.png" alt="" width="30" height="30"></span>
+        <span class="start-menu__who">harishb</span>
+      </div>
+      <ul class="start-menu__list">
+        <li><a href="#top">Welcome Center</a></li>
+        <li><a href="#about">My Profile</a></li>
+        <li><a href="#experience">Event Viewer</a></li>
+        <li><a href="#projects">Installed Applications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <p class="start-menu__foot">Windows harish XP &mdash; all systems operational</p>
+      <div class="start-menu__divider" role="separator"></div>
+      <ul class="start-menu__list">
+        <li><button type="button" id="logoff-btn">Log Off <span class="mono">harishb</span>...</button></li>
+        <li><button type="button" id="shutdown-btn">Shut Down...</button></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ======================= SHUTDOWN ======================= -->
+  <div class="confirm" id="confirm" hidden role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+    <div class="confirm__box glass">
+      <h2 id="confirm-title" class="confirm__title">Shut down Windows?</h2>
+      <p class="confirm__text">Are you sure you want to end your session?</p>
+      <div class="confirm__actions">
+        <button class="btn btn--primary" type="button" id="confirm-yes">Yes</button>
+        <button class="btn btn--ghost" type="button" id="confirm-no">No</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="shutdown" id="shutdown" hidden aria-hidden="true">
+    <div class="shutdown__inner">
+      <p class="shutdown__text">It is now safe to turn off your computer.</p>
+      <button class="btn btn--ghost shutdown__btn" type="button" id="reboot-btn">start again</button>
+    </div>
+  </div>
+
+  <!-- ======================= FOOTER / SYSTEM TRAY (removed) ======================= -->
+
+  <script src="script.js"></script>
+</body>
+</html>
